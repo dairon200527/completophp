@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #80d0c7);
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Contenedor del formulario */
+form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Título */
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-weight: 600;
+  margin-top: 0;        /* 🔹 elimina el espacio arriba */
+  margin-bottom: 25px;  /* mantiene el espacio debajo */
+}
+
+/* Etiquetas */
+label {
+  display: block;
+  margin-top: 15px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Inputs y selects */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border: 1px solid #ccd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  border-color: #6dd5fa;
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(109, 213, 250, 0.3);
+}
+
+/* Botón */
+input[type="submit"] {
+  margin-top: 20px;
+  width: 100%;
+  background: linear-gradient(135deg, #6dd5fa, #2980b9);
+  border: none;
+  padding: 12px;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(135deg, #5dade2, #3498db);
+  transform: translateY(-2px);
+}
+
+/* Efecto pequeño al presionar */
+input[type="submit"]:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 10px rgba(52, 152, 219, 0.3);
+}
